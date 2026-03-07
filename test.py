@@ -27,6 +27,7 @@ devices = {
     
     "air2": OutputDevice(22),
     "light2": OutputDevice(23),
+    
     "air3": OutputDevice(24),
     #3p
     "light3": OutputDevice(25),
