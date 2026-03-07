@@ -21,12 +21,18 @@ class OutputDevice:
 
 devices = {
     "air1": OutputDevice(17),
-    "air2": OutputDevice(27),
-    "air3": OutputDevice(22),
-    "air4": OutputDevice(23),
-    "light1": OutputDevice(24),
-    "light2": OutputDevice(25),
-    "light3": OutputDevice(5),
+    
+    "light1": OutputDevice(27),
+    
+    "air2": OutputDevice(22),
+    "light2": OutputDevice(23),
+    "air3": OutputDevice(24),
+    
+    "light3": OutputDevice(25),
+    
+    "air4": OutputDevice(5),
+    
+    #gnd
 }
 
 
