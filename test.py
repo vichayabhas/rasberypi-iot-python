@@ -20,6 +20,7 @@ class OutputDevice:
 
 
 devices = {
+    #10p
     "air1": OutputDevice(17),
     
     "light1": OutputDevice(27),
@@ -32,6 +33,7 @@ devices = {
     #6p
     "air4": OutputDevice(5),
     #gnd
+    #10p
 }
 
 
